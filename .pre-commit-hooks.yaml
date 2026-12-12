@@ -1,0 +1,5 @@
+- id: codespell-conda
+  name: codespell-conda
+  description: 'This hook runs codespell.'
+  entry: codespell --write-changes --exit-non-zero-on-fix
+  language: conda
